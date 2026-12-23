@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 76" width="132" height="76" role="img" aria-label="Cozy holiday teacup and paper plane doodle">
+          <!-- Cozy teacup -->
+          <path d="M22 36 H58 V54 C58 62 51 67 40 67 C29 67 22 62 22 54 Z" fill="#fffdf9" stroke="#9e473a" stroke-width="2.2"/>
+          <path d="M58 41 H66 C71 41 73 45 73 50 C73 55 70 59 64 59 H58" fill="none" stroke="#9e473a" stroke-width="2.2"/>
+          <path d="M32 28 Q30 21 34 16" fill="none" stroke="#c97b6b" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M46 28 Q44 21 48 16" fill="none" stroke="#c97b6b" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Snowflake & paper plane -->
+          <g transform="translate(96,24)" stroke="#5b7c74" stroke-width="1.8" stroke-linecap="round">
+            <line x1="-8" y1="0" x2="8" y2="0"/>
+            <line x1="0" y1="-8" x2="0" y2="8"/>
+            <line x1="-6" y1="-6" x2="6" y2="6"/>
+            <line x1="-6" y1="6" x2="6" y2="-6"/>
+          </g>
+          <polygon points="84,54 122,42 104,64 99,56" fill="#e59a8d" stroke="#8f5a3c" stroke-width="1.2"/>
+        </svg>

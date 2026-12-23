@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="560" height="96" role="img" aria-label="Christmas and New Year 2027 cartoon banner">
+          <rect width="560" height="96" rx="10" fill="#faf4ea"/>
+          <!-- Snow-dusted mountains -->
+          <path d="M180 96 L232 42 L284 96 Z" fill="#9fb6b0" opacity="0.55"/>
+          <path d="M214 61 L232 42 L250 61 L241 56 L232 64 L223 56 Z" fill="#fffdf9"/>
+          <path d="M258 96 L306 52 L354 96 Z" fill="#8ea7a4" opacity="0.48"/>
+          <path d="M291 66 L306 52 L321 66 L313 61 L306 69 L299 61 Z" fill="#fffdf9"/>
+          <!-- Pine sprigs & cozy holiday lantern -->
+          <g transform="translate(52,20)">
+            <path d="M-24 22 Q-4 4 22 10" fill="none" stroke="#4f7364" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="-14" cy="14" rx="8" ry="4" transform="rotate(-25 -14 14)" fill="#5b7c74"/>
+            <ellipse cx="4" cy="10" rx="8" ry="4" transform="rotate(-10 4 10)" fill="#5b7c74"/>
+            <circle cx="16" cy="13" r="4" fill="#c94b3b"/>
+            <rect x="-5" y="24" width="10" height="4" rx="1.5" fill="#8f5a3c"/>
+            <ellipse cx="0" cy="43" rx="13" ry="16" fill="#d45b47"/>
+            <circle cx="0" cy="43" r="4" fill="#f7d07a"/>
+          </g>
+          <!-- Cute Santa / winter cap star -->
+          <g transform="translate(132,48)">
+            <path d="M-16 14 L2 -18 L18 14 Z" fill="#c94b3b"/>
+            <rect x="-18" y="12" width="38" height="8" rx="4" fill="#fffdf9" stroke="#e2d6c7" stroke-width="1"/>
+            <circle cx="2" cy="-20" r="5" fill="#fffdf9" stroke="#e2d6c7" stroke-width="1"/>
+          </g>
+          <!-- Celebratory 2027 sparkler cartoon -->
+          <g transform="translate(396,48)">
+            <line x1="-22" y1="26" x2="10" y2="-6" stroke="#8f6a4f" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M12 -10 L15 -22 L18 -10 L30 -7 L18 -4 L15 8 L12 -4 L0 -7 Z" fill="#e5a93c"/>
+            <circle cx="33" cy="-20" r="2.5" fill="#c94b3b"/>
+            <circle cx="-4" cy="-24" r="2.5" fill="#5b7c74"/>
+            <text x="26" y="31" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#9e473a">2027</text>
+          </g>
+          <!-- Little red gift / envelope -->
+          <g transform="translate(494,54)">
+            <rect x="-18" y="-12" width="36" height="30" rx="4" fill="#c94b3b"/>
+            <rect x="-3" y="-12" width="6" height="30" fill="#f7d07a"/>
+            <rect x="-18" y="0" width="36" height="5" fill="#f7d07a"/>
+            <path d="M0 -12 C-9 -24 -20 -18 -12 -12 Z" fill="#f7d07a"/>
+            <path d="M0 -12 C9 -24 20 -18 12 -12 Z" fill="#f7d07a"/>
+          </g>
+          <!-- Twinkling stars -->
+          <circle cx="232" cy="18" r="2.5" fill="#e5a93c"/>
+          <circle cx="336" cy="22" r="2" fill="#d88c7a"/>
+          <circle cx="452" cy="20" r="2.5" fill="#e5a93c"/>
+        </svg>
